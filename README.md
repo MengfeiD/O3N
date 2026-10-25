@@ -1,5 +1,5 @@
 <p align="center">
-<h1 align="center"><strong>O3N: Omnidirectional Open-Vocabulary Occupancy Prediction for Urban Autonomous Agents</strong></h1>
+<h1 align="center"><strong>O3N: Omnidirectional Open-Vocabulary Occupancy Prediction for Embodied Intelligent Robotics</strong></h1>
 
 <p align="center">
     <a href="https://scholar.google.com/citations?user=amFy9D8AAAAJ">Mengfei Duan</a><sup>1*</sup>,
@@ -35,7 +35,7 @@ Please consider referencing this paper if you use the ```code``` or ```data``` f
 Thanks a lot :)
 ```
 @article{duan2026o3n,
-  title={O3N: Omnidirectional Open-Vocabulary Occupancy Prediction for Urban Autonomous Agents},
+  title={O3N: Omnidirectional Open-Vocabulary Occupancy Prediction for Embodied Intelligent Robotics},
   author={Mengfei Duan and Hao Shi and Fei Teng and Guoqiang Zhao and Yuheng Zhang and Zhiyong Li and Kailun Yang},
   journal={arXiv preprint arXiv:2603.12144},
   year={2026}
